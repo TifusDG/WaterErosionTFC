@@ -1,0 +1,11 @@
+[
+  {
+    "modid": "watererosion",
+    "name": "Water Erosion TFC",
+    "description": "Realistic flowing water erosion adapted for TerraFirmaCraft.",
+    "version": "${version}",
+    "mcversion": "${mcversion}",
+    "authorList": ["Tifus"],
+    "dependencies": ["mixinbooter", "tfc"]
+  }
+]
